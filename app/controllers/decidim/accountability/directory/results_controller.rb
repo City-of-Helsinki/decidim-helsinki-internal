@@ -43,7 +43,7 @@ module Decidim
 
         def results
           parent_id = params[:parent_id].presence
-          @results ||= search.result.joins(:component).where(parent_id: parent_id).order("decidim_components.created_at" => :desc, created_at: :desc).page(params[:page]).per(12)
+          @results ||= search.result.joins(:component).where(parent_id: parent_id).order(published_at: :desc, created_at: :desc).page(params[:page]).per(12)
         end
 
         def result
