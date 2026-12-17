@@ -22,14 +22,6 @@ GIT
       decidim-tags (~> 0.27.0)
 
 GIT
-  remote: https://github.com/mainio/decidim-module-adminauth.git
-  revision: bcb5dd69c512db6d80fcb2eec7122803637e0217
-  specs:
-    decidim-adminauth (0.27.0)
-      decidim-core (~> 0.27.0)
-      rotp (~> 6.3)
-
-GIT
   remote: https://github.com/mainio/decidim-module-antivirus.git
   revision: 221f9a6375195ff15902ffe9262da8276aa5033b
   branch: release/0.27-stable
@@ -86,6 +78,14 @@ GIT
       decidim-core (~> 0.27.0)
       rgeo (= 3.0.1)
       rgeo-geojson (= 2.1.1)
+
+GIT
+  remote: https://github.com/mainio/decidim-module-otpauth.git
+  revision: 96b2b229fe855ecceff45632a9d4ba76dff29996
+  specs:
+    decidim-otpauth (0.27.0)
+      decidim-core (~> 0.27.0)
+      rotp (~> 6.3)
 
 GIT
   remote: https://github.com/mainio/decidim-module-plans.git
@@ -725,7 +725,7 @@ GEM
     rgeo (3.0.1)
     rgeo-geojson (2.1.1)
       rgeo (>= 1.0.0)
-    rotp (6.3.0)
+    rotp (6.4.0)
     rspec-core (3.13.6)
       rspec-support (~> 3.13.0)
     rspec-expectations (3.13.5)
@@ -860,7 +860,6 @@ DEPENDENCIES
   decidim-accountability (= 0.27.6)
   decidim-accountability_simple!
   decidim-admin (= 0.27.6)
-  decidim-adminauth!
   decidim-antivirus!
   decidim-api (= 0.27.6)
   decidim-apiauth!
@@ -873,6 +872,7 @@ DEPENDENCIES
   decidim-helsinki_profile!
   decidim-locations!
   decidim-meetings (= 0.27.6)
+  decidim-otpauth!
   decidim-pages (= 0.27.6)
   decidim-participatory_processes (= 0.27.6)
   decidim-plans!

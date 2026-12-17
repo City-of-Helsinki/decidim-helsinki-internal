@@ -34,12 +34,12 @@ gem "searchlight", "~> 4.1"
 
 # External modules
 gem "decidim-accountability_simple", github: "mainio/decidim-module-accountability_simple", branch: "release/0.27-nubu"
-gem "decidim-adminauth", github: "mainio/decidim-module-adminauth"
 gem "decidim-antivirus", github: "mainio/decidim-module-antivirus", branch: "release/0.27-stable"
 gem "decidim-apiauth", github: "mainio/decidim-module-apiauth", branch: "release/0.27-stable"
 gem "decidim-favorites", github: "mainio/decidim-module-favorites", branch: "release/0.27-stable"
 gem "decidim-feedback", github: "mainio/decidim-module-feedback", branch: "release/0.27-stable"
 gem "decidim-locations", github: "mainio/decidim-module-locations", branch: "release/0.27-stable"
+gem "decidim-otpauth", github: "mainio/decidim-module-otpauth"
 gem "decidim-plans", github: "mainio/decidim-module-plans", branch: "release/0.27-stable"
 gem "decidim-redirects", github: "mainio/decidim-module-redirects", branch: "release/0.27-stable"
 gem "decidim-tags", github: "mainio/decidim-module-tags", branch: "release/0.27-stable"
